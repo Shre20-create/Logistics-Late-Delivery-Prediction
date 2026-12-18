@@ -1,0 +1,30 @@
+Logistics-Late-Delivery-Prediction/
+│
+├── data/
+│   └── shipments.csv
+│
+├── models/
+│   ├── best_model.pkl
+│   └── threshold.json
+│
+├── notebooks/
+│   └── Logistics_ML_Capstone.ipynb
+│
+├── api/
+│   └── main.py
+│
+├── app/
+│   └── streamlit_app.py
+│
+├── tests/
+│   ├── test_pipeline.py
+│   └── test_api.py
+│
+├── src/
+│   ├── train.py
+│   └── drift_monitor.py
+│
+├── Dockerfile
+├── requirements.txt
+├── model_card.md
+└── README.md
