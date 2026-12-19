@@ -1,14 +1,16 @@
-Logistics-Late-Delivery-Prediction/
+Logistics_ML_Project/
 │
 ├── data/
-│   └── shipments.csv
+│   ├── logistics_shipments.csv
+│   └── cleaned_shipments.csv
 │
 ├── models/
-│   ├── best_model.pkl
-│   └── threshold.json
+│   ├── best_model.joblib
+│   ├── preprocessor.joblib
+│   └── model_metadata.json
 │
 ├── notebooks/
-│   └── Logistics_ML_Capstone.ipynb
+│   └── Logistics_ML_Training.ipynb
 │
 ├── api/
 │   └── main.py
@@ -16,15 +18,21 @@ Logistics-Late-Delivery-Prediction/
 ├── app/
 │   └── streamlit_app.py
 │
-├── tests/
-│   ├── test_pipeline.py
-│   └── test_api.py
-│
 ├── src/
 │   ├── train.py
 │   └── drift_monitor.py
 │
-├── Dockerfile
+├── tests/
+│   ├── test_api.py
+│   └── test_pipeline.py
+│
+├── outputs/
+│   ├── model_comparison.csv
+│   ├── confusion_matrix.png
+│   └── feature_importance.png
+│
 ├── requirements.txt
+├── Dockerfile
+├── README.md
 ├── model_card.md
-└── README.md
+└── .gitignore
